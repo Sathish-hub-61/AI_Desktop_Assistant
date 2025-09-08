@@ -1,0 +1,25 @@
+# Core dependencies
+requests==2.31.0
+
+# Database
+sqlite3-binary  # optional, standard lib but can be added for portability
+
+# GUI
+tk==0.1.0
+customtkinter==5.2.1
+
+# Speech (STT + TTS)
+SpeechRecognition==3.10.0
+pyttsx3==2.90
+pyaudio==0.2.14
+
+# NLP & Chatbot
+nltk==3.8.1
+transformers==4.33.3
+torch>=2.0.0
+
+# Email
+secure-smtplib==0.1.1  # optional, stdlib covers smtplib already
+
+# Utilities
+python-dotenv==1.0.0
